@@ -1,0 +1,24 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* Light Mode */
+body.light {
+  background: white;
+  color: black;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #121212;
+  color: white;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  margin-top: 20px;
+}
